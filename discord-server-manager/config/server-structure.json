@@ -1,0 +1,1738 @@
+{
+  "server": {
+    "name": "LUNTIAN",
+    "tagline": "A little piece of the province, wherever you are.",
+    "theme": "professional cozy Filipino province-life community; forest green, sage, warm cream, earth brown; clean emoji-led names and readable channel labels",
+    "version": "3.0"
+  },
+  "roles": [
+    {
+      "name": "Owner",
+      "color": "#244A35",
+      "hoist": true,
+      "position": 1
+    },
+    {
+      "name": "Co-Owner",
+      "color": "#356B4A",
+      "hoist": true,
+      "position": 2
+    },
+    {
+      "name": "Head Admin",
+      "color": "#527D59",
+      "hoist": true,
+      "position": 3
+    },
+    {
+      "name": "Admin",
+      "color": "#6F8F68",
+      "hoist": true,
+      "position": 4
+    },
+    {
+      "name": "Head Moderator",
+      "color": "#8A9B65",
+      "hoist": true,
+      "position": 5
+    },
+    {
+      "name": "Moderator",
+      "color": "#A0A66C",
+      "hoist": true,
+      "position": 6
+    },
+    {
+      "name": "Support Team",
+      "color": "#6D9B91",
+      "hoist": true,
+      "position": 7
+    },
+    {
+      "name": "Event Manager",
+      "color": "#C18C55",
+      "hoist": true,
+      "position": 8
+    },
+    {
+      "name": "Game Developer",
+      "color": "#477D9B",
+      "hoist": true,
+      "position": 9
+    },
+    {
+      "name": "Builder",
+      "color": "#6795A0",
+      "hoist": true,
+      "position": 10
+    },
+    {
+      "name": "QA Tester",
+      "color": "#8A83A8",
+      "hoist": true,
+      "position": 11
+    },
+    {
+      "name": "Content Creator",
+      "color": "#B9788A",
+      "hoist": true,
+      "position": 12
+    },
+    {
+      "name": "Streamer",
+      "color": "#C58B76",
+      "hoist": true,
+      "position": 13
+    },
+    {
+      "name": "Partner",
+      "color": "#B49A61",
+      "hoist": true,
+      "position": 14
+    },
+    {
+      "name": "Member",
+      "color": "#78916F",
+      "hoist": false,
+      "position": 15
+    },
+    {
+      "name": "Verified",
+      "color": "#91A58A",
+      "hoist": false,
+      "position": 16
+    },
+    {
+      "name": "Community Manager",
+      "color": "#547B69",
+      "hoist": true,
+      "position": 17
+    },
+    {
+      "name": "Creator Manager",
+      "color": "#A87587",
+      "hoist": true,
+      "position": 18
+    },
+    {
+      "name": "Social Media Manager",
+      "color": "#8D9B68",
+      "hoist": true,
+      "position": 19
+    },
+    {
+      "name": "Finance Manager",
+      "color": "#B18B55",
+      "hoist": true,
+      "position": 20
+    },
+    {
+      "name": "Recruitment Manager",
+      "color": "#7D8BA8",
+      "hoist": true,
+      "position": 21
+    }
+  ],
+  "categories": [
+    {
+      "name": "🌿・WELCOME TO LUNTIAN",
+      "position": 0,
+      "permissions": {
+        "@everyone": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory"
+          ]
+        },
+        "Owner": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages",
+            "ManageChannels"
+          ]
+        },
+        "Co-Owner": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages",
+            "ManageChannels"
+          ]
+        },
+        "Head Admin": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages",
+            "ManageChannels"
+          ]
+        },
+        "Admin": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages",
+            "ManageChannels"
+          ]
+        },
+        "Moderator": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Support Team": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        }
+      },
+      "channels": [
+        {
+          "name": "👋・welcome",
+          "type": "text",
+          "topic": "Welcome to LUNTIAN — a cozy Filipino province-life community.",
+          "position": 0,
+          "legacyNames": [
+            "welcome-greetings"
+          ]
+        },
+        {
+          "name": "📜・community-guidelines",
+          "type": "text",
+          "topic": "Read our community standards and safety guidelines.",
+          "position": 1,
+          "legacyNames": [
+            "server-rules"
+          ]
+        },
+        {
+          "name": "📢・announcements",
+          "type": "announcement",
+          "topic": "Official community announcements. Follow for important news.",
+          "position": 2,
+          "legacyNames": [
+            "announcements"
+          ]
+        },
+        {
+          "name": "🧭・getting-started",
+          "type": "text",
+          "topic": "How to join the Roblox experience, get started, and find your way around.",
+          "position": 3,
+          "legacyNames": [
+            "start-playing"
+          ]
+        },
+        {
+          "name": "🎭・choose-your-roles",
+          "type": "text",
+          "topic": "Choose platform, game-notification, and interest roles.",
+          "position": 4,
+          "legacyNames": [
+            "pick-your-roles"
+          ]
+        },
+        {
+          "name": "❓・faq",
+          "type": "text",
+          "topic": "Quick answers about LUNTIAN, gameplay, and community support.",
+          "position": 5
+        }
+      ],
+      "legacyNames": [
+        "START HERE",
+        "🌿・START HERE"
+      ]
+    },
+    {
+      "name": "🏡・THE LUNTIAN WORLD",
+      "position": 1,
+      "permissions": {
+        "@everyone": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory"
+          ]
+        },
+        "Owner": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages",
+            "ManageChannels"
+          ]
+        },
+        "Co-Owner": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages",
+            "ManageChannels"
+          ]
+        },
+        "Head Admin": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages",
+            "ManageChannels"
+          ]
+        },
+        "Admin": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages",
+            "ManageChannels"
+          ]
+        },
+        "Game Developer": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "QA Tester": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        }
+      },
+      "channels": [
+        {
+          "name": "🌾・about-the-game",
+          "type": "text",
+          "topic": "Explore, build your kubo, grow crops, raise animals, cook, trade, and enjoy province life.",
+          "position": 0
+        },
+        {
+          "name": "🛠️・game-updates",
+          "type": "announcement",
+          "topic": "Official game patches, updates, and release notes.",
+          "position": 1,
+          "legacyNames": [
+            "game-updates"
+          ]
+        },
+        {
+          "name": "🗺️・development-roadmap",
+          "type": "text",
+          "topic": "Planned features and development priorities. Roadmap items may change.",
+          "position": 2,
+          "legacyNames": [
+            "roadmap"
+          ]
+        },
+        {
+          "name": "👀・sneak-peeks",
+          "type": "text",
+          "topic": "Previews of upcoming locations, items, systems, and features.",
+          "position": 3,
+          "legacyNames": [
+            "sneak-peeks"
+          ]
+        },
+        {
+          "name": "📚・game-guides",
+          "type": "text",
+          "topic": "Tips, tutorials, and player-created guides.",
+          "position": 4
+        },
+        {
+          "name": "🐛・known-issues",
+          "type": "text",
+          "topic": "Confirmed bugs, workarounds, and status updates.",
+          "position": 5,
+          "legacyNames": [
+            "known-issues"
+          ]
+        }
+      ],
+      "legacyNames": [
+        "GAME UPDATES",
+        "🏡・THE LUNTIAN WORLD"
+      ]
+    },
+    {
+      "name": "🌻・COMMUNITY PLAZA",
+      "position": 2,
+      "permissions": {
+        "@everyone": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "AddReactions",
+            "EmbedLinks",
+            "AttachFiles"
+          ]
+        },
+        "Moderator": {
+          "allow": [
+            "ManageMessages"
+          ]
+        },
+        "Head Moderator": {
+          "allow": [
+            "ManageMessages"
+          ]
+        },
+        "Admin": {
+          "allow": [
+            "ManageMessages"
+          ]
+        },
+        "Head Admin": {
+          "allow": [
+            "ManageMessages"
+          ]
+        }
+      },
+      "channels": [
+        {
+          "name": "💬・tambayan",
+          "type": "text",
+          "topic": "The community hangout. Pull up a chair and say hello.",
+          "position": 0,
+          "slowmode": 2,
+          "legacyNames": [
+            "general-chat"
+          ]
+        },
+        {
+          "name": "🌱・introductions",
+          "type": "text",
+          "topic": "Introduce yourself and tell us what you enjoy doing.",
+          "position": 1,
+          "slowmode": 10
+        },
+        {
+          "name": "📸・screenshots-and-clips",
+          "type": "text",
+          "topic": "Share your favorite LUNTIAN moments and gameplay clips.",
+          "position": 2
+        },
+        {
+          "name": "🎨・fan-creations",
+          "type": "text",
+          "topic": "Art, builds, edits, and other community creations.",
+          "position": 3
+        },
+        {
+          "name": "💡・suggestions",
+          "type": "text",
+          "topic": "Share constructive ideas to improve LUNTIAN.",
+          "position": 4,
+          "slowmode": 15
+        },
+        {
+          "name": "🗳️・community-polls",
+          "type": "text",
+          "topic": "Community polls and feedback threads.",
+          "position": 5
+        },
+        {
+          "name": "😂・kalokohan",
+          "type": "text",
+          "topic": "Memes, jokes, and wholesome chaos. Keep it respectful.",
+          "position": 6
+        }
+      ],
+      "legacyNames": [
+        "COMMUNITY PLAZA"
+      ]
+    },
+    {
+      "name": "🌾・PROVINCE LIFE",
+      "position": 3,
+      "permissions": {
+        "@everyone": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "AddReactions",
+            "EmbedLinks",
+            "AttachFiles"
+          ]
+        },
+        "Moderator": {
+          "allow": [
+            "ManageMessages"
+          ]
+        },
+        "Admin": {
+          "allow": [
+            "ManageMessages"
+          ]
+        }
+      },
+      "channels": [
+        {
+          "name": "🚜・farm-and-harvest",
+          "type": "text",
+          "topic": "Crops, farming tips, harvests, and farm layouts.",
+          "position": 0
+        },
+        {
+          "name": "🏡・kubo-and-home-designs",
+          "type": "text",
+          "topic": "Show off your kubo, house upgrades, gardens, and decorations.",
+          "position": 1
+        },
+        {
+          "name": "🐓・animals-and-pets",
+          "type": "text",
+          "topic": "Share your animals, pets, and care tips.",
+          "position": 2
+        },
+        {
+          "name": "🧺・market-and-trading",
+          "type": "text",
+          "topic": "Trading and marketplace discussions. Beware of scams; trades are at your own risk.",
+          "position": 3
+        },
+        {
+          "name": "🍲・lutong-bahay",
+          "type": "text",
+          "topic": "Cooking, recipes, and food discoveries.",
+          "position": 4
+        },
+        {
+          "name": "🌤️・province-stories",
+          "type": "text",
+          "topic": "Share your cozy countryside adventures.",
+          "position": 5
+        }
+      ],
+      "legacyNames": [
+        "PROVINCE LIFE"
+      ]
+    },
+    {
+      "name": "🧰・PLAYER SUPPORT",
+      "position": 4,
+      "permissions": {
+        "@everyone": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "AddReactions",
+            "EmbedLinks",
+            "AttachFiles"
+          ]
+        },
+        "Support Team": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Moderator": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Head Moderator": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Admin": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Head Admin": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        }
+      },
+      "channels": [
+        {
+          "name": "🆘・get-help",
+          "type": "text",
+          "topic": "Ask questions and get help from the community and support team.",
+          "position": 0,
+          "slowmode": 5
+        },
+        {
+          "name": "🐞・report-a-bug",
+          "type": "text",
+          "topic": "Report reproducible bugs. Include steps, device, and screenshots where possible.",
+          "position": 1
+        },
+        {
+          "name": "🚩・report-a-player",
+          "type": "text",
+          "topic": "Use the private ticket panel for sensitive player reports. Do not post personal information here.",
+          "position": 2
+        },
+        {
+          "name": "📖・helpful-resources",
+          "type": "text",
+          "topic": "Official links, controls, troubleshooting, and guides.",
+          "position": 3
+        }
+      ],
+      "legacyNames": [
+        "HELP AND SUPPORT",
+        "🧰・HELP AND SUPPORT"
+      ]
+    },
+    {
+      "name": "🎥・CREATOR & PARTNER HUB",
+      "position": 5,
+      "permissions": {
+        "@everyone": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory"
+          ]
+        },
+        "Owner": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages",
+            "ManageChannels"
+          ]
+        },
+        "Co-Owner": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages",
+            "ManageChannels"
+          ]
+        },
+        "Admin": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Content Creator": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "AddReactions",
+            "EmbedLinks",
+            "AttachFiles"
+          ]
+        },
+        "Streamer": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "AddReactions",
+            "EmbedLinks",
+            "AttachFiles"
+          ]
+        },
+        "Partner": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "AddReactions",
+            "EmbedLinks",
+            "AttachFiles"
+          ]
+        }
+      },
+      "channels": [
+        {
+          "name": "📺・creator-showcase",
+          "type": "text",
+          "topic": "Showcase videos, streams, and LUNTIAN content.",
+          "position": 0
+        },
+        {
+          "name": "🔔・live-and-video-alerts",
+          "type": "text",
+          "topic": "Creator live streams and new video notifications.",
+          "position": 1
+        },
+        {
+          "name": "🤝・creator-network",
+          "type": "text",
+          "topic": "Collaborations, creator opportunities, and partnerships.",
+          "position": 2
+        },
+        {
+          "name": "💬・creator-lounge",
+          "type": "text",
+          "topic": "A dedicated space for approved creators and streamers.",
+          "position": 3
+        }
+      ],
+      "legacyNames": [
+        "CREATORS CORNER"
+      ]
+    },
+    {
+      "name": "🎉・EVENTS & COMMUNITY ACTIVITIES",
+      "position": 6,
+      "permissions": {
+        "@everyone": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory"
+          ]
+        },
+        "Owner": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages",
+            "ManageChannels"
+          ]
+        },
+        "Co-Owner": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages",
+            "ManageChannels"
+          ]
+        },
+        "Head Admin": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages",
+            "ManageChannels"
+          ]
+        },
+        "Admin": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages",
+            "ManageChannels"
+          ]
+        },
+        "Event Manager": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Moderator": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        }
+      },
+      "channels": [
+        {
+          "name": "📅・event-announcements",
+          "type": "announcement",
+          "topic": "Official events, competitions, and community activities.",
+          "position": 0
+        },
+        {
+          "name": "📝・event-signups",
+          "type": "text",
+          "topic": "Register for upcoming community events.",
+          "position": 1
+        },
+        {
+          "name": "🏆・event-results",
+          "type": "text",
+          "topic": "Winners, highlights, and event recaps.",
+          "position": 2
+        },
+        {
+          "name": "🎁・giveaways",
+          "type": "text",
+          "topic": "Official giveaway posts and winner announcements. Check eligibility and rules.",
+          "position": 3
+        }
+      ],
+      "legacyNames": [
+        "EVENTS AND ACTIVITIES"
+      ]
+    },
+    {
+      "name": "🎧・VOICE HANGOUTS",
+      "position": 7,
+      "permissions": {
+        "@everyone": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "AddReactions",
+            "EmbedLinks",
+            "AttachFiles"
+          ]
+        },
+        "Moderator": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Admin": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        }
+      },
+      "channels": [
+        {
+          "name": "🌿・province-tambayan",
+          "type": "voice",
+          "topic": "Casual voice hangout.",
+          "position": 0
+        },
+        {
+          "name": "🌾・farm-together",
+          "type": "voice",
+          "topic": "Play and farm together.",
+          "position": 1
+        },
+        {
+          "name": "🎮・game-night",
+          "type": "voice",
+          "topic": "Community game nights.",
+          "position": 2
+        },
+        {
+          "name": "🎵・music-room",
+          "type": "voice",
+          "topic": "Music and chill. Follow voice-channel rules.",
+          "position": 3
+        },
+        {
+          "name": "💤・afk",
+          "type": "voice",
+          "topic": "Automatic AFK room.",
+          "position": 4
+        }
+      ],
+      "legacyNames": [
+        "VOICE TAMBAYAN"
+      ]
+    },
+    {
+      "name": "🤖・BOT & COMMUNITY TOOLS",
+      "position": 8,
+      "permissions": {
+        "@everyone": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "AddReactions",
+            "EmbedLinks",
+            "AttachFiles"
+          ]
+        },
+        "Moderator": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Admin": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        }
+      },
+      "channels": [
+        {
+          "name": "🤖・bot-commands",
+          "type": "text",
+          "topic": "Use bot commands here to keep other channels tidy.",
+          "position": 0
+        },
+        {
+          "name": "🎲・bot-games",
+          "type": "text",
+          "topic": "Mini-games, leveling, and community bot activities.",
+          "position": 1
+        },
+        {
+          "name": "📊・community-stats",
+          "type": "text",
+          "topic": "Community milestones and server activity snapshots.",
+          "position": 2
+        }
+      ],
+      "legacyNames": [
+        "BOT CORNER"
+      ]
+    },
+    {
+      "name": "🔒・STAFF OPERATIONS",
+      "position": 9,
+      "permissions": {
+        "@everyone": {
+          "deny": [
+            "ViewChannel"
+          ]
+        },
+        "Owner": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "AddReactions",
+            "EmbedLinks",
+            "AttachFiles"
+          ]
+        },
+        "Co-Owner": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "AddReactions",
+            "EmbedLinks",
+            "AttachFiles"
+          ]
+        },
+        "Head Admin": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "AddReactions",
+            "EmbedLinks",
+            "AttachFiles"
+          ]
+        },
+        "Admin": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "AddReactions",
+            "EmbedLinks",
+            "AttachFiles"
+          ]
+        },
+        "Head Moderator": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "AddReactions",
+            "EmbedLinks",
+            "AttachFiles"
+          ]
+        },
+        "Moderator": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "AddReactions",
+            "EmbedLinks",
+            "AttachFiles"
+          ]
+        },
+        "Support Team": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "AddReactions",
+            "EmbedLinks",
+            "AttachFiles"
+          ]
+        },
+        "Event Manager": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "AddReactions",
+            "EmbedLinks",
+            "AttachFiles"
+          ]
+        }
+      },
+      "channels": [
+        {
+          "name": "💬・staff-chat",
+          "type": "text",
+          "topic": "Private staff coordination and day-to-day discussion.",
+          "position": 0
+        },
+        {
+          "name": "📌・staff-announcements",
+          "type": "text",
+          "topic": "Internal notices, policies, and staff instructions.",
+          "position": 1
+        },
+        {
+          "name": "🗓️・staff-scheduling",
+          "type": "text",
+          "topic": "Staff shifts, event coverage, and availability.",
+          "position": 2
+        },
+        {
+          "name": "🎟️・ticket-queue",
+          "type": "text",
+          "topic": "Private ticket alerts and support handoffs. Restrict transcripts to assigned staff.",
+          "position": 3
+        },
+        {
+          "name": "📝・staff-meeting-notes",
+          "type": "text",
+          "topic": "Meeting agendas, decisions, and action items.",
+          "position": 4
+        },
+        {
+          "name": "🔊・staff-voice",
+          "type": "voice",
+          "topic": "Private staff voice room.",
+          "position": 5
+        }
+      ],
+      "legacyNames": [
+        "STAFF BAHAY"
+      ]
+    },
+    {
+      "name": "🛡️・TRUST & MODERATION",
+      "position": 10,
+      "permissions": {
+        "@everyone": {
+          "deny": [
+            "ViewChannel"
+          ]
+        },
+        "Owner": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Co-Owner": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Head Admin": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Admin": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Head Moderator": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Moderator": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        }
+      },
+      "channels": [
+        {
+          "name": "🚨・mod-alerts",
+          "type": "text",
+          "topic": "Escalations, urgent reports, and safety alerts.",
+          "position": 0
+        },
+        {
+          "name": "📂・moderation-cases",
+          "type": "text",
+          "topic": "Private case notes, evidence links, and follow-up status. Handle sensitive data carefully.",
+          "position": 1
+        },
+        {
+          "name": "📜・mod-log-review",
+          "type": "text",
+          "topic": "Review moderation logs and bot actions.",
+          "position": 2
+        },
+        {
+          "name": "🔐・appeals-review",
+          "type": "text",
+          "topic": "Review appeals and document decisions.",
+          "position": 3
+        },
+        {
+          "name": "🔊・mod-voice",
+          "type": "voice",
+          "topic": "Private moderator voice room.",
+          "position": 4
+        }
+      ],
+      "legacyNames": []
+    },
+    {
+      "name": "🧪・DEVELOPMENT STUDIO",
+      "position": 11,
+      "permissions": {
+        "@everyone": {
+          "deny": [
+            "ViewChannel"
+          ]
+        },
+        "Owner": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "AttachFiles",
+            "EmbedLinks"
+          ]
+        },
+        "Co-Owner": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "AttachFiles",
+            "EmbedLinks"
+          ]
+        },
+        "Game Developer": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "AttachFiles",
+            "EmbedLinks"
+          ]
+        },
+        "Builder": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "AttachFiles",
+            "EmbedLinks"
+          ]
+        },
+        "QA Tester": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "AttachFiles",
+            "EmbedLinks"
+          ]
+        }
+      },
+      "channels": [
+        {
+          "name": "💻・dev-discussion",
+          "type": "text",
+          "topic": "Private development coordination.",
+          "position": 0,
+          "legacyNames": [
+            "dev-chat"
+          ]
+        },
+        {
+          "name": "🧩・bug-triage",
+          "type": "text",
+          "topic": "Prioritize, assign, and track game issues.",
+          "position": 1
+        },
+        {
+          "name": "🧪・qa-testing",
+          "type": "text",
+          "topic": "Test plans, test builds, reproduction steps, and QA feedback.",
+          "position": 2,
+          "legacyNames": [
+            "build-testing"
+          ]
+        },
+        {
+          "name": "🚀・release-management",
+          "type": "text",
+          "topic": "Release checklist, deployment notes, and rollback planning.",
+          "position": 3,
+          "legacyNames": [
+            "release-checklist"
+          ]
+        },
+        {
+          "name": "🧱・build-review",
+          "type": "text",
+          "topic": "Map, asset, and environment review.",
+          "position": 4
+        },
+        {
+          "name": "🔊・dev-voice",
+          "type": "voice",
+          "topic": "Private developer voice room.",
+          "position": 5,
+          "legacyNames": [
+            "dev-voice"
+          ]
+        }
+      ],
+      "legacyNames": [
+        "DEV STUDIO"
+      ]
+    },
+    {
+      "name": "👑・LEADERSHIP",
+      "position": 12,
+      "permissions": {
+        "@everyone": {
+          "deny": [
+            "ViewChannel"
+          ]
+        },
+        "Owner": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "AttachFiles",
+            "EmbedLinks"
+          ]
+        },
+        "Co-Owner": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "AttachFiles",
+            "EmbedLinks"
+          ]
+        },
+        "Head Admin": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "AttachFiles",
+            "EmbedLinks"
+          ]
+        }
+      },
+      "channels": [
+        {
+          "name": "🧭・leadership-room",
+          "type": "text",
+          "topic": "Owner, co-owner, and head admin planning.",
+          "position": 0
+        },
+        {
+          "name": "📈・operations-and-growth",
+          "type": "text",
+          "topic": "Community growth, partnerships, staffing, and long-term plans.",
+          "position": 1
+        },
+        {
+          "name": "💰・revenue-and-budget",
+          "type": "text",
+          "topic": "Restricted financial planning and approved budget records.",
+          "position": 2
+        },
+        {
+          "name": "⚖️・staff-reviews",
+          "type": "text",
+          "topic": "Private staff performance, recruitment, and role decisions.",
+          "position": 3
+        }
+      ],
+      "legacyNames": []
+    },
+    {
+      "name": "⚙️・ADMIN & BOT LOGS",
+      "position": 13,
+      "permissions": {
+        "@everyone": {
+          "deny": [
+            "ViewChannel"
+          ]
+        },
+        "Owner": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages"
+          ]
+        },
+        "Co-Owner": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages"
+          ]
+        },
+        "Head Admin": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages"
+          ]
+        },
+        "Admin": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages"
+          ]
+        }
+      },
+      "channels": [
+        {
+          "name": "📋・server-audit-log",
+          "type": "text",
+          "topic": "Bot and server configuration change summaries.",
+          "position": 0
+        },
+        {
+          "name": "🤖・bot-status",
+          "type": "text",
+          "topic": "Bot uptime, errors, and integration status.",
+          "position": 1
+        },
+        {
+          "name": "🧾・automation-history",
+          "type": "text",
+          "topic": "Review automated actions and workflow runs.",
+          "position": 2
+        }
+      ],
+      "legacyNames": []
+    },
+    {
+      "name": "📣・COMMUNITY MANAGEMENT",
+      "position": 14,
+      "permissions": {
+        "@everyone": {
+          "deny": [
+            "ViewChannel"
+          ]
+        },
+        "Owner": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Co-Owner": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Head Admin": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Admin": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Community Manager": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Head Moderator": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Moderator": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Support Team": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages"
+          ]
+        },
+        "Event Manager": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages"
+          ]
+        }
+      },
+      "channels": [
+        {
+          "name": "📌・community-planning",
+          "type": "text",
+          "topic": "Internal community calendar, engagement plans, and announcements.",
+          "position": 0
+        },
+        {
+          "name": "📥・member-feedback-review",
+          "type": "text",
+          "topic": "Review feedback escalated from public suggestion channels.",
+          "position": 1
+        },
+        {
+          "name": "🧑‍🤝‍🧑・member-concerns",
+          "type": "text",
+          "topic": "Coordinate member support and resolve community concerns.",
+          "position": 2
+        },
+        {
+          "name": "📊・community-health",
+          "type": "text",
+          "topic": "Discuss retention, participation, and community insights.",
+          "position": 3
+        },
+        {
+          "name": "🔊・community-team-voice",
+          "type": "voice",
+          "topic": "Private community management voice room.",
+          "position": 4
+        }
+      ]
+    },
+    {
+      "name": "🤝・CREATOR PARTNERSHIPS",
+      "position": 15,
+      "permissions": {
+        "@everyone": {
+          "deny": [
+            "ViewChannel"
+          ]
+        },
+        "Owner": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Co-Owner": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Head Admin": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Creator Manager": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Content Creator": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages"
+          ]
+        },
+        "Streamer": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages"
+          ]
+        }
+      },
+      "channels": [
+        {
+          "name": "📨・creator-applications",
+          "type": "text",
+          "topic": "Review creator and streamer applications.",
+          "position": 0
+        },
+        {
+          "name": "🗂️・creator-roster",
+          "type": "text",
+          "topic": "Internal creator directory and partnership status.",
+          "position": 1
+        },
+        {
+          "name": "📅・campaign-planning",
+          "type": "text",
+          "topic": "Coordinate sponsored posts, launch coverage, and content campaigns.",
+          "position": 2
+        },
+        {
+          "name": "📦・creator-assets",
+          "type": "text",
+          "topic": "Share approved game assets, media kits, and posting guidelines.",
+          "position": 3
+        },
+        {
+          "name": "🔊・creator-team-voice",
+          "type": "voice",
+          "topic": "Private creator coordination voice room.",
+          "position": 4
+        }
+      ]
+    },
+    {
+      "name": "💼・BUSINESS & FINANCE",
+      "position": 16,
+      "permissions": {
+        "@everyone": {
+          "deny": [
+            "ViewChannel"
+          ]
+        },
+        "Owner": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Co-Owner": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Head Admin": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Finance Manager": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        }
+      },
+      "channels": [
+        {
+          "name": "💰・revenue-reports",
+          "type": "text",
+          "topic": "Restricted revenue and monetization reporting.",
+          "position": 0
+        },
+        {
+          "name": "🧾・expenses-and-receipts",
+          "type": "text",
+          "topic": "Track approved expenses and supporting records.",
+          "position": 1
+        },
+        {
+          "name": "🎯・budget-planning",
+          "type": "text",
+          "topic": "Plan budgets for development, marketing, events, and giveaways.",
+          "position": 2
+        },
+        {
+          "name": "📑・payment-approvals",
+          "type": "text",
+          "topic": "Record approvals; never post passwords, bank credentials, or sensitive payment details.",
+          "position": 3
+        }
+      ]
+    },
+    {
+      "name": "🧑‍💼・RECRUITMENT & STAFFING",
+      "position": 17,
+      "permissions": {
+        "@everyone": {
+          "deny": [
+            "ViewChannel"
+          ]
+        },
+        "Owner": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Co-Owner": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Head Admin": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Recruitment Manager": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        },
+        "Head Moderator": {
+          "allow": [
+            "ViewChannel",
+            "ReadMessageHistory",
+            "SendMessages",
+            "ManageMessages"
+          ]
+        }
+      },
+      "channels": [
+        {
+          "name": "📨・staff-applications",
+          "type": "text",
+          "topic": "Review staff applications and candidate notes.",
+          "position": 0
+        },
+        {
+          "name": "🗣️・interview-room",
+          "type": "text",
+          "topic": "Coordinate staff interviews and evaluations.",
+          "position": 1
+        },
+        {
+          "name": "📋・staff-onboarding",
+          "type": "text",
+          "topic": "Onboarding checklist, expectations, and role assignment.",
+          "position": 2
+        },
+        {
+          "name": "📚・staff-handbook-drafts",
+          "type": "text",
+          "topic": "Draft and review internal staff procedures.",
+          "position": 3
+        }
+      ]
+    }
+  ]
+}

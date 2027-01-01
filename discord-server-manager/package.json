@@ -1,0 +1,13 @@
+{
+  "name": "discord-server-manager",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A safe Discord server channel manager with preview, sync, and confirmed rebuild commands.",
+  "scripts": {
+    "start": "node src/index.js",
+    "register": "node src/deploy-commands.js"
+  },
+  "engines": { "node": ">=20.0.0" },
+  "dependencies": { "discord.js": "^14.29.0", "dotenv": "^16.4.7" }
+}
